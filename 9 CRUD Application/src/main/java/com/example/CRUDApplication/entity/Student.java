@@ -1,5 +1,4 @@
-package com.example.CRUDOperation.entity;
-
+package com.example.CRUDApplication.entity;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 
@@ -7,11 +6,12 @@ import jakarta.persistence.Id;
 public class Student {
     @Id
     private Long id;
+
     private String name;
     private int age;
     private String email;
     private int rollNo;
-    private String subjects;
+    private String subject;
 
     public Long getId() {
         return id;
@@ -29,7 +29,7 @@ public class Student {
         this.name = name;
     }
 
-    public int getAge() {
+    public int getAge(int i) {
         return age;
     }
 
@@ -37,7 +37,7 @@ public class Student {
         this.age = age;
     }
 
-    public String getEmail() {
+    public String getEmail(String s) {
         return email;
     }
 
@@ -53,11 +53,11 @@ public class Student {
         this.rollNo = rollNo;
     }
 
-    public String getSubjects() {
-        return subjects;
+    public String getSubject() {
+        return subject;
     }
 
-    public void setSubjects(String subjects) {
-        this.subjects = subjects;
+    public void setSubject(String subject) {
+        this.subject = subject;
     }
 }
