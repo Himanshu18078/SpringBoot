@@ -1,18 +1,9 @@
-package in.strikes.crudSpringBootDemo.dto;
+package in.strikes.crudDemo.dto;
 
 import java.time.LocalDateTime;
 
-public class StudentResponseDto {
+public class CreateStudentResponseDto {
     private Long id;
-
-    public Long getId() {
-        return id;
-    }
-
-    public void setId(Long id) {
-        this.id = id;
-    }
-
     private String name;
     private int age;
     private String email;
@@ -22,20 +13,12 @@ public class StudentResponseDto {
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
 
-    public LocalDateTime getCreatedAt() {
-        return createdAt;
+    public Long getId() {
+        return id;
     }
 
-    public void setCreatedAt(LocalDateTime createdAt) {
-        this.createdAt = createdAt;
-    }
-
-    public LocalDateTime getUpdatedAt() {
-        return updatedAt;
-    }
-
-    public void setUpdatedAt(LocalDateTime updatedAt) {
-        this.updatedAt = updatedAt;
+    public void setId(Long id) {
+        this.id = id;
     }
 
     public String getName() {
@@ -84,5 +67,21 @@ public class StudentResponseDto {
 
     public void setMessage(String message) {
         this.message = message;
+    }
+
+    public LocalDateTime getCreatedAt() {
+        return createdAt;
+    }
+
+    public void setCreatedAt(LocalDateTime createdAt) {
+        this.createdAt = createdAt;
+    }
+
+    public LocalDateTime getUpdatedAt() {
+        return updatedAt;
+    }
+
+    public void setUpdatedAt(LocalDateTime updatedAt) {
+        this.updatedAt = updatedAt;
     }
 }
